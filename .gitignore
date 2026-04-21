@@ -1,0 +1,10 @@
+# тома БД не коммитить
+postgres/binary/
+clickhouse/binary/
+
+BigDataLab2Application/target/
+spark-logs/
+
+.idea/
+*.iml
+.vscode/

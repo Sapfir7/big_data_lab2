@@ -1,0 +1,41 @@
+<yandex>
+    <!-- Network settings -->
+    <listen_host>0.0.0.0</listen_host>
+
+    <!-- Logger settings -->
+    <logger>
+        <level>trace</level>
+        <log>/var/log/clickhouse-server/clickhouse-server.log</log>
+        <errorlog>/var/log/clickhouse-server/clickhouse-server.err.log</errorlog>
+        <size>1000M</size>
+        <count>10</count>
+    </logger>
+
+    <!-- Uncomment to enable HTTP basic authentication -->
+    <!--
+    <http_server_default_response>
+        <![CDATA[<html><body><h1>ClickHouse</h1></body></html>]]>
+    </http_server_default_response>
+    <accounts>
+        <default>
+            <password>your_password</password>
+        </default>
+    </accounts>
+    -->
+
+    <!-- Uncomment to set memory limits -->
+    <!--
+    <max_memory_usage>10000000000</max_memory_usage>
+    <max_memory_usage_for_user>5000000000</max_memory_usage_for_user>
+    -->
+
+    <!-- Uncomment to enable query logging -->
+    <!--
+    <query_log>
+        <database>system</database>
+        <table>query_log</table>
+        <partition_by>toYYYYMM(event_date)</partition_by>
+        <flush_interval_milliseconds>7500</flush_interval_milliseconds>
+    </query_log>
+    -->
+</yandex>
